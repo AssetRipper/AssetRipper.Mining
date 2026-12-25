@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="LICENSE.md" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="AssetRipper.Mining.AssemblyNameCollector/AssetRipper.Mining.AssemblyNameCollector.csproj" />
+  <Project Path="AssetRipper.Mining.EngineFileExtractor/AssetRipper.Mining.EngineFileExtractor.csproj" />
+  <Project Path="AssetRipper.Mining.PredefinedAssets.Tests/AssetRipper.Mining.PredefinedAssets.Tests.csproj" />
+  <Project Path="AssetRipper.Mining.PredefinedAssets/AssetRipper.Mining.PredefinedAssets.csproj" />
+</Solution>
